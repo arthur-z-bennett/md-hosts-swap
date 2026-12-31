@@ -1,0 +1,1 @@
+Reads host profile rows from a TOML config, formats a markdown table summary count, and atomically replaces the target hosts file through a temporary sibling.
